@@ -1,0 +1,24 @@
+# Build output
+target/
+*.log
+
+# Local tooling that must not enter the image
+apache-maven-3.9.9/
+mvn.cmd
+mvnw.cmd
+start.bat
+
+# Local secrets and docs
+.env
+.env.*
+!.env.example
+.git/
+.gitignore
+docs/
+.freebuff/
+README.md
+
+# IDE files
+.idea/
+.vscode/
+*.iml
